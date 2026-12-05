@@ -110,7 +110,7 @@
           "name": "وجبة ربع دجاج مشوية",
           "description": "(رز - بطاطا)",
           "price": "20 د.ل",
-          "image": ""
+          "image": "https://raw.githubusercontent.com/hmodajoma-sketch/alrawabiresturant2/main/images/img_1796498228939_129.jpg"
         },
         {
           "name": "وجبة كفتة بالدجاج",
@@ -152,6 +152,30 @@
           "name": "وجبة كباب دجاج سيخين",
           "description": "(سيخين - رز - بطاطا)",
           "price": "27 د.ل",
+          "image": ""
+        },
+        {
+          "name": "وجبة اسكلوب مشوي",
+          "description": "(3قطع -رز - بطاطا)",
+          "price": "25 د.ل",
+          "image": ""
+        },
+        {
+          "name": "وجبة دجاج محمرة كاملة",
+          "description": "(رز - بطاطا)",
+          "price": "55 د.ل",
+          "image": ""
+        },
+        {
+          "name": "وجبة نص دجاج محمرة",
+          "description": "(رز - بطاطا)",
+          "price": "28 د.ل",
+          "image": ""
+        },
+        {
+          "name": "وجبة دجاج محمر",
+          "description": "",
+          "price": "50 د.ل",
           "image": ""
         }
       ]
