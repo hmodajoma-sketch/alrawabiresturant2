@@ -311,30 +311,60 @@
       ]
     },
     {
-      "section_name": "وجبات فخارة",
+      "section_name": "سندوتشات غربي",
       "items": [
         {
-          "name": "فخارة شيش طاووق بالجبنه",
+          "name": "اسكالوب باني",
           "description": "",
-          "price": "40 د.ل",
+          "price": "16 د.ل",
           "image": ""
         },
         {
-          "name": "فخارة توشكا لحم بالجبنة",
+          "name": "اسكالوب مشوي",
           "description": "",
-          "price": "45 د.ل",
+          "price": "14 د.ل",
           "image": ""
         },
         {
-          "name": "فخارة كباب هندي لحم",
+          "name": "تويستر دجاج",
           "description": "",
-          "price": "35 د.ل",
+          "price": "25 د.ل",
           "image": ""
         },
         {
-          "name": "فخارة كباب هندي دجاج",
+          "name": "برجر دجاج بدون دحي",
           "description": "",
-          "price": "30 د.ل",
+          "price": "10 د.ل",
+          "image": ""
+        },
+        {
+          "name": "برجر لحم بدون دحي",
+          "description": "",
+          "price": "12 د.ل",
+          "image": ""
+        },
+        {
+          "name": "برجر دجاج دبل بدون دحي",
+          "description": "",
+          "price": "16 د.ل",
+          "image": ""
+        },
+        {
+          "name": "برجر لحم دبل بدون دحي",
+          "description": "",
+          "price": "18 د.ل",
+          "image": ""
+        },
+        {
+          "name": "برجر قنبلة",
+          "description": "",
+          "price": "20 د.ل",
+          "image": ""
+        },
+        {
+          "name": "تاكوس فاهيتا دجاج",
+          "description": "",
+          "price": "25 د.ل",
           "image": ""
         }
       ]
